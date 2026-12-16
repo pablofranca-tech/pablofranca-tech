@@ -84,6 +84,10 @@ Operação de equipamentos, monitoramento de indicadores e apoio na resolução 
 ## 📊 Atividade no GitHub
 
 <p align="center">
+  <img height="190" src="profile/top-langs.svg" alt="Linguagens mais usadas" />
+</p>
+
+<p align="center">
   <img height="165" src="https://streak-stats.demolab.com/?user=pablofranca-tech&hide_border=true&background=0d1117&ring=00ffbe&fire=00ffbe&currStreakLabel=00ffbe&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=6e7681" alt="Sequência de contribuições" />
 </p>
 
